@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purnank | Showcase</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pt-5 mt-5">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <span style="color: var(--primary);">PUR</span>NANK
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">Showcase</a>
+                            <ul class="dropdown-menu dropdown-menu-dark">
+                                <li><a class="dropdown-item" href="#gallery">Gallery</a></li>
+                                <li><a class="dropdown-item" href="#menu">Restaurant Menu</a></li>
+                                <li><a class="dropdown-item" href="#catalog">Catalog & Products</a></li>
+                                <li><a class="dropdown-item" href="#dashboard">Dashboard & Data</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="info.html#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="info.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container py-5">
+        
+        <section id="gallery" class="mb-5 py-4">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold"><span style="color: var(--primary);">01.</span> Project Gallery</h2>
+                <span class="badge bg-primary">Task 9</span>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 gallery-container">
+                    <div class="glass-card p-0 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Work 1" class="gallery-img">
+                        <div class="p-3"><h5>Frontend Design</h5></div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-container">
+                    <div class="glass-card p-0 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Work 2" class="gallery-img">
+                        <div class="p-3"><h5>Backend Logic</h5></div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 gallery-container">
+                    <div class="glass-card p-0 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=600&q=80" alt="Work 3" class="gallery-img">
+                        <div class="p-3"><h5>App Architecture</h5></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-secondary my-5">
+
+        <section id="dashboard" class="mb-5 py-4">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold"><span style="color: var(--primary);">02.</span> Analytics Dashboard</h2>
+                <span class="badge bg-primary">Task 17</span>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="glass-card dashboard-stat">
+                        <div class="stat-value">1,280</div>
+                        <div class="text-secondary small">Total Users</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="glass-card dashboard-stat">
+                        <div class="stat-value">85%</div>
+                        <div class="text-secondary small">Engagement</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="glass-card dashboard-stat">
+                        <div class="stat-value">$12k</div>
+                        <div class="text-secondary small">Revenue</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="glass-card dashboard-stat">
+                        <div class="stat-value">4.9</div>
+                        <div class="text-secondary small">Rating</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5 py-4">
+            <h3 class="h4 mb-4">Educational Records <span class="badge bg-secondary ms-2" style="font-size: 0.6rem;">Tasks 14, 15</span></h3>
+            <div class="glass-card mb-4">
+                <h5 class="mb-3">Student Leaderboard</h5>
+                <div class="table-responsive">
+                    <table class="table table-dark table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Name</th>
+                                <th>Score</th>
+                                <th>Progress</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1st</td><td>Alice Johnson</td><td>98%</td><td><div class="progress" style="height: 5px;"><div class="progress-bar bg-info" style="width: 98%"></div></div></td></tr>
+                            <tr><td>2nd</td><td>Bob Smith</td><td>94%</td><td><div class="progress" style="height: 5px;"><div class="progress-bar bg-info" style="width: 94%"></div></div></td></tr>
+                            <tr><td>3rd</td><td>Charlie Brown</td><td>91%</td><td><div class="progress" style="height: 5px;"><div class="progress-bar bg-info" style="width: 91%"></div></div></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="mb-5 py-4">
+            <h3 class="h4 mb-4">Culinary Excellence <span class="badge bg-secondary ms-2" style="font-size: 0.6rem;">Tasks 11, 13</span></h3>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="glass-card">
+                        <h5>Signature Menu Items</h5>
+                        <ul class="list-group list-group-flush bg-transparent">
+                            <li class="list-group-item bg-transparent text-light border-secondary">Gourmet Burger - $12.99</li>
+                            <li class="list-group-item bg-transparent text-light border-secondary">Classic Caesar - $9.50</li>
+                            <li class="list-group-item bg-transparent text-light border-secondary">Truffle Pasta - $18.00</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="glass-card">
+                        <h5>Full Menu Table</h5>
+                        <table class="table table-sm table-dark">
+                            <thead><tr><th>Dish</th><th>Category</th><th>Price</th></tr></thead>
+                            <tbody>
+                                <tr><td>Steak au Poivre</td><td>Main</td><td>$28</td></tr>
+                                <tr><td>Miso Salmon</td><td>Main</td><td>$22</td></tr>
+                                <tr><td>Lava Cake</td><td>Dessert</td><td>$8</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="mb-5 py-4">
+            <h3 class="h4 mb-4">Catalog & Training <span class="badge bg-secondary ms-2" style="font-size: 0.6rem;">Tasks 12, 16, 22</span></h3>
+            <div class="glass-card">
+                <nav>
+                    <div class="nav nav-tabs border-secondary mb-3" id="nav-tab" role="tablist">
+                        <button class="nav-link active" id="course-tab" data-bs-toggle="tab" data-bs-target="#course">Course Outline</button>
+                        <button class="nav-link" id="product-tab" data-bs-toggle="tab" data-bs-target="#product">Product Catalog</button>
+                    </div>
+                </nav>
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="course">
+                        <h6>Web Technologies (Course Code: CS101)</h6>
+                        <dl class="row mt-3">
+                            <dt class="col-sm-3">Week 1-2</dt><dd class="col-sm-9">Introduction to HTML5 & Semantic Tags</dd>
+                            <dt class="col-sm-3">Week 3-4</dt><dd class="col-sm-9">CSS3 Flexbox, Grid, and Responsive Layouts</dd>
+                            <dt class="col-sm-3">Week 5-7</dt><dd class="col-sm-9">JavaScript Fundamentals & DOM Manipulation</dd>
+                        </dl>
+                    </div>
+                    <div class="tab-pane fade" id="product">
+                        <div class="table-responsive">
+                            <table class="table table-dark">
+                                <thead><tr><th>ID</th><th>Product</th><th>Specs</th><th>Price</th></tr></thead>
+                                <tbody>
+                                    <tr><td>#SKU01</td><td>MacBook Air</td><td>M2 Chip, 16GB RAM</td><td>$1199</td></tr>
+                                    <tr><td>#SKU02</td><td>Dell XPS 13</td><td>i7, 512GB SSD</td><td>$1299</td></tr>
+                                    <tr><td>#SKU03</td><td>Logitech MX Master</td><td>Wireless, Ergonomic</td><td>$99</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="py-4 text-center border-top border-secondary">
+        <p class="mb-0 text-secondary">&copy; 2026 Purnank. Built for VIT Vellore.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
